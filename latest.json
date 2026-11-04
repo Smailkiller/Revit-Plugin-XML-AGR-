@@ -3,12 +3,12 @@
     "plugins":  {
                     "XmlAgrIds":  {
                                       "title":  "XML-AGR IDS",
-                                      "version":  "1.5.0",
-                                      "url":  "https://github.com/Smailkiller/Revit-Plugin-XML-AGR-/releases/download/ids-v1.5.0/XML-AGR-IDS-Revit-CSharp-1.5.0.zip",
-                                      "sha256":  "7b90af93a16f63b8e5a0169850a2ef6700d64de5e6560617ca83902d3fe33585",
-                                      "size":  1850188,
-                                      "notes":  "Новые кнопки «Справка» и «Обновления»: проверка и установка новых версий плагинов XML-AGR прямо из Revit.",
-                                      "date":  "2026-10-25"
+                                      "version":  "1.6.0",
+                                      "url":  "https://github.com/Smailkiller/Revit-Plugin-XML-AGR-/releases/download/ids-v1.6.0/XML-AGR-IDS-Revit-CSharp-1.6.0.zip",
+                                      "sha256":  "4c3688e10b4b500c6fec5a1eb4586ff9a004ad2119175472974be7535d1ce141",
+                                      "size":  1934608,
+                                      "notes":  "Переключатель «Требования от 1 декабря» рядом с кнопкой «Проверить»: проверка категорий и параметров по новой редакции Требований к ЦИМ АГР (Приложения 2–3), правила заполнения (пустые значения, пробелы, коды МССК, RUS_Zone, форматы), типы данных и имена этажей из 5 полей. Выключен — проверка как раньше.",
+                                      "date":  "2026-11-04"
                                   },
                     "XmlAgrZones":  {
                                         "title":  "XML-AGR Зоны",
